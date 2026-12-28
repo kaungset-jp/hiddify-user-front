@@ -121,7 +121,7 @@ const Home = () => {
         {isView("telegramProxy") && <TeleProxy />}
         {isView("ipLookup") && <IpLookup />}
       </div>
-      <div dir="ltr" className={`pwa-footer ${showMainBody && 'bg-[#E0E4F5] md:bg-transparent bg-opacity-50 md:bg-opacity-[unset]'} md:w-7/12 md:min-w-[650px] h-[10%] max-w-[1000px] w-full flex justify-between items-center px-5 md:px-0 py-5`}>
+      <div className="pwa-top-rest w-full md:w-7/12 md:min-w-[650px] max-w-[1000px] h-[90%]">
           <FooterSocialIcons />
           <BrandAndLogo />
       </div>
