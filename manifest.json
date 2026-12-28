@@ -1,6 +1,6 @@
 {
   "index.css": {
-    "file": "assets/index-bca6dcae.css",
+    "file": "assets/index-22d2ac37.css",
     "src": "index.css"
   },
   "index.html": {
@@ -30,9 +30,9 @@
       "assets/Vazirmatn-FD-Black-b1246659.woff2"
     ],
     "css": [
-      "assets/index-bca6dcae.css"
+      "assets/index-22d2ac37.css"
     ],
-    "file": "assets/index-7ebe6e41.js",
+    "file": "assets/index-ae527c33.js",
     "isEntry": true,
     "src": "index.html"
   },
