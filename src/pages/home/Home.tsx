@@ -1,7 +1,7 @@
 import MainBody from "./components/MainBody"
 import { isRtl } from '../../utils/languages';
 import BrandAndLogo from "./components/BrandAndLogo"
-import FooterSocialIcons from "./components/FooterSocialIcons"
+// import FooterSocialIcons from "./components/FooterSocialIcons"
 import Header from "./components/Header"
 import { AllConfigs } from "./allConfigs"
 import { useEffect, useState } from "react"
@@ -122,10 +122,12 @@ const Home = () => {
         {isView("ipLookup") && <IpLookup />}
       </div>
       <div className="pwa-top-rest w-full md:w-7/12 md:min-w-[650px] max-w-[1000px] h-[90%]">
-        <FooterSocialIcons />
-        <BrandAndLogo />
-      </div>
-    </div>
+  {isView("allConfigs") && <AllConfigs />}
+  {isView("home") && <MainBody />}
+  {isView("telegramProxy") && <TeleProxy />}
+  {isView("ipLookup") && <IpLookup />}
+</div>
+</div>
   )
 }
 
