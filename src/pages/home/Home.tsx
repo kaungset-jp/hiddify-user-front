@@ -115,12 +115,6 @@ const Home = () => {
         showMainBody={isView("home")}
         info={getInfo.data}
       />
-      <div className="pwa-top-rest w-full md:w-7/12 md:min-w-[650px] max-w-[1000px] h-[80%]">
-        {isView("allConfigs") && <AllConfigs />}
-        {isView("home") && <MainBody />}
-        {isView("telegramProxy") && <TeleProxy />}
-        {isView("ipLookup") && <IpLookup />}
-      </div>
       <div className="pwa-top-rest w-full md:w-7/12 md:min-w-[650px] max-w-[1000px] h-[90%]">
   {isView("allConfigs") && <AllConfigs />}
   {isView("home") && <MainBody />}
